@@ -1,0 +1,33 @@
+# Unity auto-generated (se regeneran solos, NO subir)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+
+# Builds
+[Bb]uild/
+[Bb]uilds/
+ShaderCache/
+
+# Visual Studio / Rider
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+ExportedObj/
+
+# Asset Store - descargar desde Unity Asset Store directamente
+Assets/TerrainSampleAssets/
+Assets/TreePackVol.1/
+Assets/Proxy Games/
+Assets/R&M Studios/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
